@@ -47,3 +47,7 @@ this should work
     ionic start todo blank
     cd todo
     ionic platform android
+
+### ide
+
+http://brackets.io/
