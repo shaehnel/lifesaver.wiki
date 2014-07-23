@@ -20,13 +20,19 @@ then
 
 ### android sdk
 
-- go to http://developer.android.com/sdk/
-- unzip and rename folder to `android`, then
+go to http://developer.android.com/sdk/. 
+unzip and rename folder to `android`, then
 
-    mv android /opt
+    sudo mv android /opt
     /opt/android/sdk/tools/android 
 
-agree to licenses and install whatever it wants to be installed
+agree to licenses and install whatever it wants to be installed. I had to install Android SDK Build-tools 19 (that's what cordova told me)
+
+edit ~/.bash_profile
+
+    export ANDROID_HOME=/opt/adt-bundle-mac-x86_64-20140321/sdk
+    ANDROID_TOOLS=$ANDROID_HOME/tools/:$ANDROID_HOME/platform-tools
+    export PATH=$ANDROID_TOOLS:$PATH
 
 ### tools for mobile app development
     
