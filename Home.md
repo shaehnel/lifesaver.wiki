@@ -1,1 +1,1 @@
-Welcome to the lifesaver wiki!
+[Mac development setup]
