@@ -1,1 +1,5 @@
-some text
+### Setup Git client
+used https://mac.github.com/
+
+### Install homebrew
+http://brew.sh/
