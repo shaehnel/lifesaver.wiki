@@ -26,7 +26,7 @@ unzip and rename folder to `android`, then
     sudo mv android /opt
     /opt/android/sdk/tools/android 
 
-agree to licenses and install whatever it wants to be installed. I had to install Android SDK Build-tools 19 (that's what cordova told me)
+agree to licenses and install whatever it wants to be installed. I had to install Android 4.4.2 API 19 (that's what cordova told me)
 
 edit ~/.bash_profile
 
