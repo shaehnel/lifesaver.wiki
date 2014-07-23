@@ -15,6 +15,7 @@ http://brew.sh/
 then
 
     brew install maven
+    brew install ant
     brew install npm
 
 ### install tools for mobile app development
