@@ -18,7 +18,10 @@ then
     brew install npm
 
 ### install tools for mobile app development
+
+http://developer.android.com/sdk/
     
     npm install -g bower
     npm install -g grunt
     npm install -g cordova
+
