@@ -16,4 +16,3 @@ then
 
     brew install maven
     brew install npm
-    brew install bower
