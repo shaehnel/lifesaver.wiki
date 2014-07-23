@@ -1,3 +1,5 @@
+nice guide http://blog.danielgempesaw.com/post/83809119400/getting-started-with-ionic-and-appium-for-a-new-android
+
 ### install java
 type once into terminal
 
