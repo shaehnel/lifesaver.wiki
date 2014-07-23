@@ -16,3 +16,9 @@ then
 
     brew install maven
     brew install npm
+
+### Install tools for mobile app development
+    
+    npm install -g bower
+    npm install -g grunt
+    npm install -g cordova
