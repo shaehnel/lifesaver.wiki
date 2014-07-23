@@ -23,8 +23,8 @@ then
 - go to http://developer.android.com/sdk/
 - unzip and rename folder to `android`, then
 
-    mv android /Applications
-    /Applications/android/sdk/tools/android 
+    mv android /opt
+    /opt/android/sdk/tools/android 
 
 agree to licenses and install whatever it wants to be installed
 
