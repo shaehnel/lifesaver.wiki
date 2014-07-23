@@ -38,7 +38,12 @@ edit ~/.bash_profile
 
 ### tools for mobile app development
     
-    npm install -g bower
-    npm install -g grunt
-    npm install -g cordova
+    npm install -g bower grunt cordova ionic
 
+### verification
+
+this should work
+
+    ionic start todo blank
+    cd todo
+    ionic platform android
