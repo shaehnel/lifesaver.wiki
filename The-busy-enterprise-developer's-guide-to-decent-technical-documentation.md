@@ -2,6 +2,7 @@ _work in progress_
 
 content
 * target audience
+* structure
 * voice and language
 * grammar
 * formatting
