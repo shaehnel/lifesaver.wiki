@@ -52,10 +52,6 @@ Rather than writing a long paragraph, consider using a list. Here are some notes
 - Sentences should end with a period.
 - Single-word items should not end with a comma.
 
-## Tables
-
-For the content of tables use the rules that apply for lists. Unfortunately, I cannot place a table here.
-
 ## Code samples
 
 Code samples help to get the reader active. Here are some notes:
