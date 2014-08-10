@@ -90,6 +90,8 @@ Here comes a bit `inline code`. I also like to use that for filenames, for examp
 
 Here is something about a menu item. To use it, go to **File** and then click **Open**. 
 
+A cross reference should be part of the sentence, for example the link to the [Twitter Bootstrap documentation](http://getbootstrap.com/getting-started/).
+
 # Further readings
 
 Much more detailed information is available in books such as:
