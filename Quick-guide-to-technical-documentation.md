@@ -63,7 +63,7 @@ Code samples help to get the reader active. Here are some notes:
 
 Diagrams can help transporting information much quicker than text. Here are some notes:
 - Introduce the diagram in the text before it is shown.
-- Some people have difficulties differentiating colors. 
+- Be careful with colors because some people have difficulties differentiating them. 
 - Use friendly, non-aggressive colors.
 - Align the boxes and the lines to avoid confusion.
 
