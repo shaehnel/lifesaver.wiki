@@ -13,7 +13,7 @@ This document is for people that are in a situation similar to where I was a few
 
 # Language
 
-A friendly voice and simple, clear sentences with easy-to-understand wording help the reader to follow the text. Many times, both writers and readers are not native English speakers.
+A friendly voice and simple, clear sentences with easy-to-understand wording help the reader understanding the text a bit better. Many times, both writers and readers are not native English speakers.
 
 Keep the following in mind:
 - Make every word count.
@@ -24,7 +24,7 @@ Keep the following in mind:
 - Avoid jargon, non-English words (ad-hoc), abbreviations (i.e., e.g.).
 - For numbers, use 1, 2, 3, ten, fifty, and 1 million. Spell out ordinal numbers, for example eighty-first.
 - For dates, use June 12, 2014.
-- Use _earlier_ and _later_ rather than _below_ and _above_. For code, use _following_.
+- To refer to other parts of the text, use _earlier_ and _later_ rather than _below_ and _above_. For code and graphics, use _following_.
 
 # Text structure
 
