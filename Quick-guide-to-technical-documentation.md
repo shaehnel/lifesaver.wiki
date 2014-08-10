@@ -28,7 +28,7 @@ Keep the following in mind:
 
 # Text structure
 
-It is essential to keep the text scannable. The reader is impatient and has a limited attention span. The reader will read the first parts of the page and then probably try out the code samples.
+It is essential to keep the text scannable. The reader is impatient and has a limited attention span. The reader will look at the first parts of the page and then probably try out the code samples.
 
 To keep the text scannable, consider the following:
 - Put conclusions first.
