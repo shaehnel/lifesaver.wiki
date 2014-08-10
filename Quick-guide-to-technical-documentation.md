@@ -68,9 +68,11 @@ Diagrams can help transporting information much quicker than text. Here are some
 - Align the boxes and the lines to avoid confusion.
 
 The following diagram is a good example of a diagram:
+
 ![](https://github.com/shaehnel/lifesaver/blob/master/diagram_good.png)
 
 The following diagram is a not so good example of a diagram:
+
 ![](https://github.com/shaehnel/lifesaver/blob/master/diagram_notsogood.png)
 
 # Style
