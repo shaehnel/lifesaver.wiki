@@ -71,7 +71,7 @@ The following diagram is an example which is easy to understand:
 
 ![](https://github.com/shaehnel/lifesaver/blob/master/diagram_good.png)
 
-The following diagram is an example which is irritating and confusing because the boxes have different sizes, are not aligned, and have different colors (for no apparent reason):
+The following diagram is an example which is irritating because the boxes have different sizes, are not aligned, and have different colors (for no apparent reason):
 
 ![](https://github.com/shaehnel/lifesaver/blob/master/diagram_notsogood.png)
 
