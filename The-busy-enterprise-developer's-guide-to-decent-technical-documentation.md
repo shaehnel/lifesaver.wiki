@@ -82,6 +82,8 @@ If you are writing your own style sheets, consider the following:
 - Leave a lot of white space between paragraphs and headlines.
 - Use your company's style guide.
 
+Use the available styles in a consistent way.
+
 ## Examples
 
 The following code sample shows how to use some parts of Bootstrap in your Javascript application.
@@ -90,6 +92,7 @@ The following code sample shows how to use some parts of Bootstrap in your Javas
 
 Here comes a bit `inline code`. I also like to use that for filenames, for example `/usr/local/maven`.
 
+Here is something about a menu item. To use it, go to **File** and then click **Open**. 
 
 # Further readings
 
