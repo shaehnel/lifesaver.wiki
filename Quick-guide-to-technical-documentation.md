@@ -67,11 +67,11 @@ Diagrams can help transporting information much quicker than text. Here are some
 - Use friendly, non-aggressive colors.
 - Align the boxes and the lines to avoid confusion.
 
-The following diagram is an example of a diagram which is easy to understand:
+The following diagram is an example which is easy to understand:
 
 ![](https://github.com/shaehnel/lifesaver/blob/master/diagram_good.png)
 
-The following diagram is an example of a diagram which is irritating and confusing:
+The following diagram is an example which is irritating and confusing because the boxes have different sizes, are not aligned, and have different colors (for no apparent reason):
 
 ![](https://github.com/shaehnel/lifesaver/blob/master/diagram_notsogood.png)
 
