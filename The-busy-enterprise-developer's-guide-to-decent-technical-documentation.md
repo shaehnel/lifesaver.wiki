@@ -5,4 +5,6 @@ content
 * voice and language
 * grammar
 * formatting
+** general style
+** links, links to filenames
 * diagrams
