@@ -2,7 +2,7 @@ _work in progress_
 
 # Target audience
 
-This document is for people that are in a situation similar to where I was a few years ago: 
+This document is for people that are in a situation similar to where I am currently: 
 - You are a developer in a fairly large enterprise.
 - You provide services and frameworks to other developers working for the same enterprise.
 - You document your services and frameworks because you want your users to understand and like your offers.
