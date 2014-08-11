@@ -6,8 +6,7 @@ This document is for people that are in a situation similar to where I was a few
 - You are a developer in a fairly large enterprise.
 - You provide services and frameworks to other developers working for the same enterprise.
 - You document your services and frameworks because you want your users to understand and like your offers.
-- You try to keep the support effort for your services at a minimum.
-- You have very limited time for documentation tasks and your main occupation is not to be a technical writer.
+- You have limited time for documentation tasks and your main occupation is not to be a technical writer.
 
 **Disclaimer** This is what *I believe* helps writing understandable technical documentation. 
 
