@@ -3,12 +3,11 @@ _work in progress_
 # Target audience
 
 This document is for people that are in a situation similar to where I am currently: 
-- You are a developer in a fairly large enterprise.
-- You provide services and frameworks to other developers working for the same enterprise.
-- You document your services and frameworks because you want your users to understand and like your offers.
-- You have limited time for documentation tasks and your main occupation is not to be a technical writer.
+- You are a developer and you provide services to other developers working for the same organization.
+- You document your services because you want your users to understand and like your offers.
+- You have limited time for documentation tasks and you are not a technical writer.
 
-**Disclaimer** This is what *I believe* helps writing understandable technical documentation. 
+**Disclaimer:** This is what *I believe* helps writing understandable technical documentation. 
 
 # Language
 
