@@ -51,3 +51,7 @@ this should work
 ### ide
 
 http://brackets.io/
+
+### bash replacement
+iterm2 + yadr
+https://github.com/skwp/dotfiles
