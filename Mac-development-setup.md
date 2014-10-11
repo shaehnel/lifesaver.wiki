@@ -58,8 +58,9 @@ https://github.com/skwp/dotfiles
 
 ### couchdb
 http://wiki.apache.org/couchdb/Installing_on_OSX 
-- had to edit, /usr/local/Library/Formula/erlang.rb and add 
-        
+
+had to edit, /usr/local/Library/Formula/erlang.rb and add 
+
     depends_on :autoconf
 
-- see https://github.com/Homebrew/homebrew-versions/commit/35669870fe7988691e7d9e6ec472a22b845f2869
+see https://github.com/Homebrew/homebrew-versions/commit/35669870fe7988691e7d9e6ec472a22b845f2869
