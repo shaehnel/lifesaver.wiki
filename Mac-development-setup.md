@@ -55,3 +55,6 @@ http://brackets.io/
 ### bash replacement
 iterm2 + yadr
 https://github.com/skwp/dotfiles
+
+### couchdb
+http://wiki.apache.org/couchdb/Installing_on_OSX 
