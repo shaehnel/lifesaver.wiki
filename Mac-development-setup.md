@@ -19,6 +19,7 @@ then
     brew install maven
     brew install ant
     brew install npm
+    brew install gradle 
 
 ### android sdk
 
